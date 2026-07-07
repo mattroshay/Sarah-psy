@@ -46,9 +46,9 @@ export default async function FaqPage({ params }: Props) {
       name: item.question,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: item.answerBullets
-          ? `${item.answer} ${item.answerBullets.join(' · ')}`
-          : item.answer,
+text: item.answerBullets?.length
+  ? [item.answer, ...item.answerBullets.map((b) => `• ${b}`)].join('\n')
+  : item.answer,
       },
     })),
   }
