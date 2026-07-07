@@ -7,7 +7,7 @@ import { jsonLdString } from '@/lib/jsonLd'
 import { Navigation } from '@/components/ui/Navigation'
 import { Footer } from '@/components/ui/Footer'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'
 const HEADSHOT_URL = `${SITE_URL}/images/sarah-headshot.jpg`
 
 export async function generateStaticParams() {
@@ -39,6 +39,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
+// Social/profile URLs strengthen entity recognition once they exist
+// (e.g. LinkedIn, Google Business Profile). Set on Vercel when available.
+const SAME_AS = [
+  process.env.NEXT_PUBLIC_LINKEDIN_URL,
+  process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL,
+].filter((url): url is string => Boolean(url))
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -47,17 +54,34 @@ const jsonLd = {
       name: 'Sarah Cousin Roshay',
       url: SITE_URL,
       image: HEADSHOT_URL,
-      telephone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? '',
-      email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? '',
+      // Empty strings are invalid values for these properties — omit instead
+      ...(process.env.NEXT_PUBLIC_CONTACT_PHONE && {
+        telephone: process.env.NEXT_PUBLIC_CONTACT_PHONE,
+      }),
+      ...(process.env.NEXT_PUBLIC_CONTACT_EMAIL && {
+        email: process.env.NEXT_PUBLIC_CONTACT_EMAIL,
+      }),
+      ...(SAME_AS.length > 0 && { sameAs: SAME_AS }),
       address: {
         '@type': 'PostalAddress',
         streetAddress: '76 avenue de la Libération',
         addressLocality: 'Eysines',
         postalCode: '33320',
+        addressRegion: 'Nouvelle-Aquitaine',
         addressCountry: 'FR',
+      },
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: 44.88504,
+        longitude: -0.65133,
       },
       areaServed: [
         { '@type': 'City', name: 'Eysines' },
+        { '@type': 'City', name: 'Saint-Médard-en-Jalles' },
+        { '@type': 'City', name: 'Le Haillan' },
+        { '@type': 'City', name: 'Mérignac' },
+        { '@type': 'City', name: 'Bruges' },
+        { '@type': 'City', name: 'Bordeaux' },
         { '@type': 'AdministrativeArea', name: 'Bordeaux Métropole' },
         'FR',
         'GB',
@@ -68,6 +92,7 @@ const jsonLd = {
       knowsLanguage: ['en', 'fr'],
       serviceType: 'Cognitive Behavioral Therapy',
       openingHours: ['Mo 09:00-16:00', 'Tu 09:00-16:00', 'Th 09:00-16:00', 'Fr 09:00-16:00'],
+      priceRange: '60€–420€',
       currenciesAccepted: 'EUR',
       makesOffer: [
         {
@@ -105,6 +130,7 @@ const jsonLd = {
       url: SITE_URL,
       image: HEADSHOT_URL,
       knowsLanguage: ['en', 'fr'],
+      ...(SAME_AS.length > 0 && { sameAs: SAME_AS }),
     },
   ],
 }

@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { LOCALES, getPublicSlug, type Locale } from '@/lib/routes'
 import { getAllPosts } from '@/lib/blog'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'
 
 const STATIC_PAGES = ['', 'about', 'how-i-help', 'my-specialties', 'faq', 'blog', 'contact']
 
@@ -34,16 +34,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  // TODO: emit hreflang alternates for blog posts. EN and FR posts have
-  // different slugs and no explicit link between them; add a `translationSlug`
-  // (or similar) frontmatter field to lib/blog.ts so we can pair them here.
+  // Blog posts: EN and FR slugs differ, so pairs are declared explicitly via
+  // the `translationSlug` frontmatter field. x-default follows the site-wide
+  // convention of pointing at the EN version.
   for (const locale of LOCALES) {
     const posts = await getAllPosts(locale)
     for (const post of posts) {
+      const url = `${SITE_URL}/${locale}/blog/${post.slug}`
+      let languages: Record<string, string> | undefined
+      if (post.translationSlug) {
+        const otherLocale = locale === 'en' ? 'fr' : 'en'
+        const otherUrl = `${SITE_URL}/${otherLocale}/blog/${post.translationSlug}`
+        languages = {
+          [locale]: url,
+          [otherLocale]: otherUrl,
+          'x-default': locale === 'en' ? url : otherUrl,
+        }
+      }
       entries.push({
-        url: `${SITE_URL}/${locale}/blog/${post.slug}`,
+        url,
         lastModified: new Date(post.publishedAt),
         priority: 0.6,
+        ...(languages && { alternates: { languages } }),
       })
     }
   }

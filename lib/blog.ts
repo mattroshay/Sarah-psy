@@ -16,6 +16,7 @@ const PostFrontmatterSchema = z.object({
   heroImage: z.string(),
   heroImageAlt: z.string(),
   relatedSlugs: z.array(z.string()),
+  translationSlug: z.string().optional(),
 })
 
 const CONTENT_DIR = path.join(process.cwd(), 'content/blog')

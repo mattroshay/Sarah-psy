@@ -18,13 +18,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!LOCALES.includes(locale as Locale)) return {}
 
   return buildMetadata(locale as Locale, 'my-specialties', {
-    title: 'My Specialties | Expats, Burnout & Parenting | Sarah Cousin Roshay',
+    title: 'My Specialties | Therapy for Expats, Burnout & Parenting | Sarah Cousin Roshay',
     description:
-      'Areas where I specialise: therapy for expats, burnout and work stress, and parenting support. Online CBT in English & French.',
+      'Areas where I specialise: therapy for expats, burnout and work stress, and parenting support. Online CBT in English & French, in person near Bordeaux.',
   }, {
     title: "Mes spécialités | Expatriés, burn-out et parentalité | Sarah Cousin Roshay",
     description:
-      "Domaines de spécialisation : thérapie pour expatriés, burn-out et stress professionnel, soutien à la parentalité. TCC en ligne en français et anglais.",
+      "Domaines de spécialisation : thérapie pour expatriés, burn-out et stress professionnel, soutien à la parentalité. TCC en ligne et à Eysines (Bordeaux).",
   })
 }
 

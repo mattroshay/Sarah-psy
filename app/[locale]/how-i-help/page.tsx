@@ -21,11 +21,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata(locale as Locale, 'how-i-help', {
     title: 'How I Help | CBT for Anxiety, Stress & Burnout | Sarah Cousin Roshay',
     description:
-      'I use Cognitive Behavioural Therapy to help you understand anxiety, reduce overwhelm and build healthier patterns. Online sessions in English & French.',
+      'I use Cognitive Behavioural Therapy to help you understand anxiety, reduce overwhelm and build healthier patterns. Online in English & French, in person near Bordeaux (Eysines).',
   }, {
     title: "Comment j'accompagne | TCC pour anxiété, stress et burn-out | Sarah Cousin Roshay",
     description:
-      "J'utilise la thérapie cognitivo-comportementale pour vous aider à comprendre l'anxiété, réduire la surcharge et construire des schémas plus sains. En ligne.",
+      "J'utilise la thérapie cognitivo-comportementale pour vous aider à comprendre l'anxiété, réduire la surcharge et construire des schémas plus sains. En ligne et à Eysines (Bordeaux).",
   })
 }
 

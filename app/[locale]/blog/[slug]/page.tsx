@@ -10,7 +10,7 @@ import { jsonLdString } from '@/lib/jsonLd'
 import { BlogPostCard } from '@/components/ui/BlogPostCard'
 import { Banner } from '@/components/ui/Banner'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
@@ -31,11 +31,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await getPost(locale as Locale, slug)
   if (!post) return {}
 
+  const canonical = `${SITE_URL}/${locale}/blog/${slug}`
+
+  // hreflang pairing via translationSlug frontmatter, mirroring the sitemap
+  // (x-default → EN, matching the site-wide convention).
+  let languages: Record<string, string> | undefined
+  if (post.meta.translationSlug) {
+    const otherLocale = locale === 'en' ? 'fr' : 'en'
+    const otherUrl = `${SITE_URL}/${otherLocale}/blog/${post.meta.translationSlug}`
+    languages = {
+      [locale]: canonical,
+      [otherLocale]: otherUrl,
+      'x-default': locale === 'en' ? canonical : otherUrl,
+    }
+  }
+
   return {
     title: post.meta.title,
     description: post.meta.excerpt,
     alternates: {
-      canonical: `${SITE_URL}/${locale}/blog/${slug}`,
+      canonical,
+      ...(languages && { languages }),
     },
     openGraph: {
       title: post.meta.title,
