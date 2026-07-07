@@ -47,9 +47,11 @@ export function BookingChooser({ contact, urls }: BookingChooserProps) {
                 {option.title}
               </span>
               <span className="block text-sm text-muted mt-1">{option.detail}</span>
-              <span className="block text-sm text-muted mt-1">
-                {option.availability}
-              </span>
+              {option.availability?.map((line) => (
+                <span key={line} className="block text-sm text-muted mt-1">
+                  {line}
+                </span>
+              ))}
             </button>
           )
         })}

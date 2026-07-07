@@ -325,17 +325,15 @@ const fr: Dictionary = {
         discovery: {
           title: "Appel découverte",
           detail: "15 min · Gratuit",
-          availability: "En visio",
         },
         online: {
           title: "Séance en visio",
           detail: `1 heure · ${FEES.singleSession}€`,
-          availability: "Lundi · Mardi · Jeudi · Vendredi",
         },
         inPerson: {
           title: "Séance en présentiel",
           detail: `1 heure · ${FEES.singleSession}€`,
-          availability: "Mardi · Maison Thérapeia, Eysines",
+          availability: ["Uniquement le mardi", "Maison Thérapeia, Eysines"],
         },
       },
     },
@@ -386,8 +384,8 @@ const fr: Dictionary = {
   },
 
   footer: {
-    schedule:
-      "Cabinet : Maison Thérapeia, Eysines (mardi) · Téléconsultation : lundi, mardi, jeudi, vendredi",
+    scheduleInPerson: "Cabinet : Maison Thérapeia, Eysines (mardi)",
+    scheduleOnline: "Téléconsultation : lundi, mardi, jeudi, vendredi",
   },
 }
 

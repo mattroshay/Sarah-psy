@@ -42,7 +42,9 @@ export function Footer({ locale, nav, footer, contactEmail, contactPhone }: Foot
             Bilingual CBT therapist online — English & French.
           </p>
           <p className="text-sm text-white/60 leading-relaxed max-w-sm">
-            {footer.schedule}
+            {footer.scheduleInPerson}
+            <br />
+            {footer.scheduleOnline}
           </p>
         </div>
 

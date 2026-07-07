@@ -131,9 +131,9 @@ export interface ContactDict {
   booking: {
     heading: string
     options: {
-      discovery: { title: string; detail: string; availability: string }
-      online: { title: string; detail: string; availability: string }
-      inPerson: { title: string; detail: string; availability: string }
+      discovery: { title: string; detail: string; availability?: string[] }
+      online: { title: string; detail: string; availability?: string[] }
+      inPerson: { title: string; detail: string; availability?: string[] }
     }
   }
   practiceInfo: {
@@ -177,7 +177,8 @@ export interface FormsDict {
 }
 
 export interface FooterDict {
-  schedule: string
+  scheduleInPerson: string
+  scheduleOnline: string
 }
 
 export interface Dictionary {

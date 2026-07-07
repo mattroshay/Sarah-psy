@@ -324,17 +324,15 @@ const en: Dictionary = {
         discovery: {
           title: "Discovery call",
           detail: "15 min · Free",
-          availability: "Online",
         },
         online: {
           title: "Online session",
           detail: `1 hour · ${FEES.singleSession}€`,
-          availability: "Monday · Tuesday · Thursday · Friday",
         },
         inPerson: {
           title: "In-person session",
           detail: `1 hour · ${FEES.singleSession}€`,
-          availability: "Tuesdays · Maison Thérapeia, Eysines",
+          availability: ["Only Tuesdays", "Maison Thérapeia, Eysines"],
         },
       },
     },
@@ -384,8 +382,8 @@ const en: Dictionary = {
   },
 
   footer: {
-    schedule:
-      "In-person: Maison Thérapeia, Eysines (Tuesdays) · Online: Monday, Tuesday, Thursday, Friday",
+    scheduleInPerson: "In-person: Maison Thérapeia, Eysines (Tuesdays)",
+    scheduleOnline: "Online: Monday, Tuesday, Thursday, Friday",
   },
 }
 
