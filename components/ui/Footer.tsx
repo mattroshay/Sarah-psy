@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import type { NavDict } from '@/lib/i18n/types'
+import type { FooterDict, NavDict } from '@/lib/i18n/types'
 import type { Locale } from '@/lib/routes'
 import { getPublicSlug } from '@/lib/routes'
 import { CopyrightYear } from './CopyrightYear'
@@ -7,11 +7,12 @@ import { CopyrightYear } from './CopyrightYear'
 interface FooterProps {
   locale: Locale
   nav: NavDict
+  footer: FooterDict
   contactEmail?: string
   contactPhone?: string
 }
 
-export function Footer({ locale, nav, contactEmail, contactPhone }: FooterProps) {
+export function Footer({ locale, nav, footer, contactEmail, contactPhone }: FooterProps) {
   const links = [
     { label: nav.about, href: `/${locale}/${getPublicSlug(locale, 'about')}` },
     { label: nav.howIHelp, href: `/${locale}/${getPublicSlug(locale, 'how-i-help')}` },
@@ -39,6 +40,11 @@ export function Footer({ locale, nav, contactEmail, contactPhone }: FooterProps)
           </a>
           <p className="text-sm text-white/60 leading-relaxed max-w-xs">
             Bilingual CBT therapist online — English & French.
+          </p>
+          <p className="text-sm text-white/60 leading-relaxed max-w-sm">
+            {footer.scheduleInPerson}
+            <br />
+            {footer.scheduleOnline}
           </p>
         </div>
 

@@ -19,11 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata(locale as Locale, 'contact', {
     title: 'Contact | Book a Free Discovery Call | Sarah Cousin Roshay',
     description:
-      'Book a free 20-minute discovery call or send a message. Online CBT therapy in English & French — flexible across European and US time zones.',
+      'Book a free 15-minute discovery call, a 1-hour online session, or an in-person session in Eysines (Bordeaux) — or send a message. CBT therapy in English & French.',
   }, {
     title: 'Contact | Réserver un appel découverte | Sarah Cousin Roshay',
     description:
-      'Réservez un appel découverte gratuit de 20 minutes ou envoyez un message. Thérapie TCC en ligne en français et anglais.',
+      'Réservez un appel découverte gratuit de 15 minutes, une séance en visio ou en cabinet à Eysines (Bordeaux) — ou envoyez un message. Thérapie TCC en français et anglais.',
   })
 }
 
@@ -43,6 +43,7 @@ export default async function ContactPageRoute({ params }: Props) {
         formspreeEndpoint={process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT}
         discoveryCalendlyUrl={process.env.NEXT_PUBLIC_CALENDLY_DISCOVERY_URL}
         sessionCalendlyUrl={process.env.NEXT_PUBLIC_CALENDLY_SESSION_URL}
+        inPersonCalendlyUrl={process.env.NEXT_PUBLIC_CALENDLY_INPERSON_URL}
       />
     </>
   )

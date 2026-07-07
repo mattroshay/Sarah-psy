@@ -49,7 +49,22 @@ const jsonLd = {
       image: HEADSHOT_URL,
       telephone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? '',
       email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? '',
-      areaServed: ['FR', 'GB', 'US', 'BE', 'CH'],
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '76 avenue de la Libération',
+        addressLocality: 'Eysines',
+        postalCode: '33320',
+        addressCountry: 'FR',
+      },
+      areaServed: [
+        { '@type': 'City', name: 'Eysines' },
+        { '@type': 'AdministrativeArea', name: 'Bordeaux Métropole' },
+        'FR',
+        'GB',
+        'US',
+        'BE',
+        'CH',
+      ],
       knowsLanguage: ['en', 'fr'],
       serviceType: 'Cognitive Behavioral Therapy',
       openingHours: ['Mo 09:00-16:00', 'Tu 09:00-16:00', 'Th 09:00-16:00', 'Fr 09:00-16:00'],
@@ -126,6 +141,7 @@ export default async function LocaleLayout({ children, params }: Props) {
       <Footer
         locale={locale as Locale}
         nav={dict.nav}
+        footer={dict.footer}
         contactEmail={process.env.NEXT_PUBLIC_CONTACT_EMAIL}
         contactPhone={process.env.NEXT_PUBLIC_CONTACT_PHONE}
       />

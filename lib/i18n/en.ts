@@ -146,7 +146,7 @@ const en: Dictionary = {
         "are looking for practical strategies to cope better",
       ],
       closing:
-        "Since all sessions take place online, therapy is accessible wherever you are.",
+        "Sessions take place online — accessible wherever you are — or in person at my office in Eysines, near Bordeaux, on Tuesdays.",
     },
     commonIssues: {
       heading: "Common issues I support",
@@ -192,7 +192,7 @@ const en: Dictionary = {
       fees: {
         heading: "Fees",
         sessionLength:
-          "Sessions typically last 45 to 60 minutes and take place via secure video consultation.",
+          "Sessions typically last 45 to 60 minutes and take place via secure video consultation, or in person at my office in Eysines (Maison Thérapeia) on Tuesdays.",
         feeLine: `Fee: ${FEES.singleSession}€ per session`,
         packagesLead:
           "I also offer packages designed to ease the financial side of therapy.",
@@ -237,7 +237,7 @@ const en: Dictionary = {
       {
         question: "How do online sessions work?",
         answer:
-          "Sessions are 45 to 60 minutes long and take place via secure video call. All you need is a quiet, private space and a stable internet connection. Online therapy offers flexibility and allows you to access support wherever you are in the world. We typically meet weekly or bi-weekly depending on your needs and availability.",
+          "Sessions are 45 to 60 minutes long and take place via secure video call. All you need is a quiet, private space and a stable internet connection. Online therapy offers flexibility and allows you to access support wherever you are in the world. We typically meet weekly or bi-weekly depending on your needs and availability. If you prefer to meet face to face, I also see clients in person at Maison Thérapeia in Eysines (Bordeaux) on Tuesdays.",
       },
       {
         question: "How long does therapy take?",
@@ -247,7 +247,7 @@ const en: Dictionary = {
       {
         question: "Where are you based and what time zones do you cover?",
         answer:
-          "I'm based in France and work flexibly across European time zones and overlapping US hours. We'll find a slot that works for your schedule. I specialise in working with expats and international professionals from personal experience. Living abroad can bring unique challenges — such as isolation, identity shifts, or pressure to \"make it work\" — and therapy can help you navigate these more confidently.",
+          "I'm based near Bordeaux, France, and see clients in person at my office in Eysines on Tuesdays. For online sessions, I work flexibly across European time zones and overlapping US hours. We'll find a slot that works for your schedule. I specialise in working with expats and international professionals from personal experience. Living abroad can bring unique challenges — such as isolation, identity shifts, or pressure to \"make it work\" — and therapy can help you navigate these more confidently.",
       },
       {
         question: "How much does a session cost?",
@@ -318,10 +318,37 @@ const en: Dictionary = {
     pageSubtitle:
       "Send a message, book a free 15-minute discovery call or book a session — whichever feels easier.",
     formHeading: "Send a message",
-    calendlyDiscoveryHeading: "Book a discovery call",
-    calendlyDiscoveryDescription: "Free 15-minute discovery call to explore how we can work together.",
-    calendlySessionHeading: "Book a session",
-    calendlySessionDescription: "Schedule a 1-hour therapy session.",
+    booking: {
+      heading: "Book an appointment",
+      options: {
+        discovery: {
+          title: "Discovery call",
+          detail: "15 min · Free",
+        },
+        online: {
+          title: "Online session",
+          detail: `1 hour · ${FEES.singleSession}€`,
+        },
+        inPerson: {
+          title: "In-person session",
+          detail: `1 hour · ${FEES.singleSession}€`,
+          availability: ["Only Tuesdays", "Maison Thérapeia, Eysines"],
+        },
+      },
+    },
+    practiceInfo: {
+      heading: "Practical information",
+      intro:
+        "I offer both in-person and online sessions, in French or English, depending on your preference.",
+      bullets: [
+        "Tuesdays: in-person sessions at Maison Thérapeia, Eysines (Bordeaux Metropolitan Area)",
+        "Mondays, Tuesdays, Thursdays and Fridays: online sessions",
+      ],
+      entranceNote: "Entrance via the impasse du Commerce.",
+      mapsCta: "Open in Google Maps",
+      photoAltExterior: "Maison Thérapeia — the practice building in Eysines",
+      photoAltInterior: "The consultation room at Maison Thérapeia",
+    },
     calendlyFallback: "Booking link not configured.",
     fields: {
       name: "Your name",
@@ -352,6 +379,11 @@ const en: Dictionary = {
   forms: {
     submitting: "Sending…",
     tryAgain: "Try again",
+  },
+
+  footer: {
+    scheduleInPerson: "In-person: Maison Thérapeia, Eysines (Tuesdays)",
+    scheduleOnline: "Online: Monday, Tuesday, Thursday, Friday",
   },
 }
 

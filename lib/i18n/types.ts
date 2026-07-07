@@ -128,10 +128,23 @@ export interface ContactDict {
   pageTitle: string
   pageSubtitle: string
   formHeading: string
-  calendlyDiscoveryHeading: string
-  calendlyDiscoveryDescription?: string
-  calendlySessionHeading: string
-  calendlySessionDescription?: string
+  booking: {
+    heading: string
+    options: {
+      discovery: { title: string; detail: string; availability?: string[] }
+      online: { title: string; detail: string; availability?: string[] }
+      inPerson: { title: string; detail: string; availability?: string[] }
+    }
+  }
+  practiceInfo: {
+    heading: string
+    intro: string
+    bullets: string[]
+    entranceNote: string
+    mapsCta: string
+    photoAltExterior: string
+    photoAltInterior: string
+  }
   calendlyFallback: string
   fields: {
     name: string
@@ -163,6 +176,11 @@ export interface FormsDict {
   tryAgain: string
 }
 
+export interface FooterDict {
+  scheduleInPerson: string
+  scheduleOnline: string
+}
+
 export interface Dictionary {
   nav: NavDict
   home: HomeDict
@@ -174,4 +192,5 @@ export interface Dictionary {
   contact: ContactDict
   cta: CtaDict
   forms: FormsDict
+  footer: FooterDict
 }
