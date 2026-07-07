@@ -42,6 +42,7 @@ heroImageAlt: A short description of the image for screen readers
 relatedSlugs:
   - another-post-slug
   - yet-another-post-slug
+translationSlug: the-slug-of-the-same-post-in-the-other-language
 ---
 ```
 
@@ -59,6 +60,7 @@ relatedSlugs:
 | `heroImage` | Path to the post's banner image. See Step 3 below. |
 | `heroImageAlt` | A brief, accurate description of the image for accessibility and SEO, e.g. `A woman sitting alone in a Paris café looking out of the window`. |
 | `relatedSlugs` | A list of 1–3 slugs (in the same language) that are thematically linked. These appear at the bottom of the post as "Read more". You can leave this as an empty list (`[]`) if there are no related posts yet. |
+| `translationSlug` | The slug of the same article in the other language, so Google links the EN and FR versions (hreflang). Set it in **both** files of the pair. Optional — omit it until the translation exists, then add it to both posts. |
 
 ---
 

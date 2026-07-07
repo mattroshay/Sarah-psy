@@ -19,15 +19,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!LOCALES.includes(locale as Locale)) return {}
 
   return buildMetadata(locale as Locale, 'about', {
-    title: 'About me | Bilingual CBT Therapist | Sarah Cousin Roshay',
+    title: 'About me | Bilingual CBT Therapist, Bordeaux & Online | Sarah Cousin Roshay',
     description:
-      'Bilingual CBT therapist with lived expat experience, 15 years in corporate, and certified parenting support training. Online in English & French.',
-    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'}/images/sarah-headshot.jpg`,
+      'Bilingual CBT therapist with lived expat experience, 15 years in corporate, and certified parenting support training. Online in English & French, in person near Bordeaux.',
+    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'}/images/sarah-headshot.jpg`,
   }, {
-    title: "À propos de moi | Thérapeute TCC bilingue | Sarah Cousin Roshay",
+    title: "À propos de moi | Thérapeute TCC bilingue à Bordeaux | Sarah Cousin Roshay",
     description:
-      "Thérapeute TCC bilingue avec une expérience vécue de l'expatriation, 15 ans en entreprise, et une formation certifiée en soutien parental.",
-    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'}/images/sarah-headshot.jpg`,
+      "Thérapeute TCC bilingue avec une expérience vécue de l'expatriation, 15 ans en entreprise, et une formation certifiée en soutien parental. En ligne et près de Bordeaux.",
+    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'}/images/sarah-headshot.jpg`,
   })
 }
 

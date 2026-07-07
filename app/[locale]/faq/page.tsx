@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { LOCALES, type Locale } from '@/lib/routes'
 import { getDictionary } from '@/lib/i18n'
 import { buildMetadata } from '@/lib/metadata'
+import { jsonLdString } from '@/lib/jsonLd'
 import { PageHeader } from '@/components/sections/PageHeader'
 import { Banner } from '@/components/ui/Banner'
 
@@ -19,11 +20,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata(locale as Locale, 'faq', {
     title: 'FAQ | Online CBT Therapy | Sarah Cousin Roshay',
     description:
-      'Answers to common questions about online CBT therapy sessions, languages, confidentiality, and how to book a free discovery call with Sarah.',
+      'Answers to common questions about CBT therapy online and in person near Bordeaux — sessions, languages, confidentiality, and how to book a free discovery call.',
   }, {
     title: 'FAQ | Thérapie TCC en ligne | Sarah Cousin Roshay',
     description:
-      'Réponses aux questions fréquentes sur les séances de TCC en ligne, les langues, la confidentialité et comment réserver un appel découverte.',
+      'Réponses aux questions fréquentes sur la TCC en ligne et en cabinet près de Bordeaux — séances, langues, confidentialité et réservation d’un appel découverte.',
   })
 }
 
@@ -35,8 +36,29 @@ export default async function FaqPage({ params }: Props) {
   const { faq, cta } = dict
   const calendlyUrl = process.env.NEXT_PUBLIC_CALENDLY_DISCOVERY_URL || `/${locale}/contact`
 
+  // FAQPage structured data mirrors the visible Q&A verbatim (a Google
+  // requirement: schema answers must match on-page content).
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+text: item.answerBullets?.length
+  ? [item.answer, ...item.answerBullets.map((b) => `• ${b}`)].join('\n')
+  : item.answer,
+      },
+    })),
+  }
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(faqJsonLd) }}
+      />
       <PageHeader title={faq.pageTitle} subtitle={faq.pageSubtitle} />
 
       <section className="max-w-3xl mx-auto px-4 sm:px-6 py-16">

@@ -17,13 +17,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!LOCALES.includes(locale as Locale)) return {}
 
   return buildMetadata(locale as Locale, 'contact', {
-    title: 'Contact | Book a Free Discovery Call | Sarah Cousin Roshay',
+    title: 'Contact | CBT Therapy in Bordeaux (Eysines) & Online | Sarah Cousin Roshay',
     description:
-      'Book a free 15-minute discovery call, a 1-hour online session, or an in-person session in Eysines (Bordeaux) — or send a message. CBT therapy in English & French.',
+      'Book a free 15-minute discovery call, a 1-hour online session, or an in-person session in Eysines, near Bordeaux and Saint-Médard-en-Jalles. CBT in English & French.',
   }, {
-    title: 'Contact | Réserver un appel découverte | Sarah Cousin Roshay',
+    title: 'Contact | Thérapie TCC à Bordeaux (Eysines) & en ligne | Sarah Cousin Roshay',
     description:
-      'Réservez un appel découverte gratuit de 15 minutes, une séance en visio ou en cabinet à Eysines (Bordeaux) — ou envoyez un message. Thérapie TCC en français et anglais.',
+      'Réservez un appel découverte gratuit de 15 minutes, une séance en visio ou en cabinet à Eysines, près de Bordeaux et Saint-Médard-en-Jalles. TCC en français et anglais.',
   })
 }
 

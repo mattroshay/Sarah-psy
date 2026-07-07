@@ -21,7 +21,7 @@ export function buildMetadata(
   en: PageMeta,
   fr: PageMeta
 ): Metadata {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'
   const current = locale === 'en' ? en : fr
 
   const enPath = internalSegment

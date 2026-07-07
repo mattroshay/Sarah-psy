@@ -20,15 +20,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!LOCALES.includes(locale as Locale)) return {}
 
   return buildMetadata(locale as Locale, null, {
-    title: 'CBT Therapist Online | Expats & Professionals | Sarah Cousin Roshay',
+    title: 'English-Speaking CBT Therapist | Bordeaux & Online | Sarah Cousin Roshay',
     description:
-      'Bilingual CBT therapy online in English & French. Specialising in expat life, work stress, burnout and anxiety. Book a free call today.',
-    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'}/images/sarah-headshot.jpg`,
+      'Bilingual CBT therapy for expats and professionals — online in English & French, and in person near Bordeaux (Eysines). Book a free call today.',
+    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'}/images/sarah-headshot.jpg`,
   }, {
-    title: 'Thérapeute TCC en ligne | Expatriés & Professionnels | Sarah Cousin Roshay',
+    title: 'Thérapeute TCC | Bordeaux (Eysines) & en ligne | Sarah Cousin Roshay',
     description:
-      'Thérapie TCC en ligne en français et anglais. Spécialisée en expatriation, stress professionnel et anxiété. Réservez un appel découverte.',
-    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sarah-psy.com'}/images/sarah-headshot.jpg`,
+      'Thérapie TCC en français et anglais, en ligne et en cabinet à Eysines (Bordeaux). Expatriation, stress professionnel, anxiété. Réservez un appel découverte.',
+    imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'}/images/sarah-headshot.jpg`,
   })
 }
 

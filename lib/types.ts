@@ -11,5 +11,7 @@ export interface PostMeta {
   heroImage: string
   heroImageAlt: string
   relatedSlugs: string[]
+  /** Slug of the same article in the other locale (for hreflang pairing) */
+  translationSlug?: string
   readingTimeMinutes: number
 }
