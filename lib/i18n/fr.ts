@@ -147,7 +147,7 @@ const fr: Dictionary = {
         "recherchez des stratégies concrètes pour mieux faire face aux difficultés",
       ],
       closing:
-        "Toutes les séances ayant lieu en ligne, la thérapie reste accessible où que vous soyez.",
+        "Les séances ont lieu en ligne — accessibles où que vous soyez — ou en présentiel le mardi à mon cabinet d'Eysines, près de Bordeaux.",
     },
     commonIssues: {
       heading: "Les difficultés que j'accompagne fréquemment",
@@ -193,7 +193,7 @@ const fr: Dictionary = {
       fees: {
         heading: "Tarifs",
         sessionLength:
-          "Les séances durent généralement entre 45 et 60 minutes et se déroulent en visioconférence sécurisée.",
+          "Les séances durent généralement entre 45 et 60 minutes et se déroulent en visioconférence sécurisée, ou en présentiel le mardi à mon cabinet d'Eysines (Maison Thérapeia).",
         feeLine: `Tarif : ${FEES.singleSession}€ par séance`,
         packagesLead:
           "Je propose également des forfaits afin de rendre l'accompagnement plus accessible financièrement.",
@@ -238,7 +238,7 @@ const fr: Dictionary = {
       {
         question: "Comment se déroulent les séances en ligne ?",
         answer:
-          "Les séances durent entre 45 et 60 minutes et se déroulent en visioconférence sécurisée. Vous avez simplement besoin d'un endroit calme et privé ainsi que d'une connexion internet stable. La thérapie en ligne offre plus de flexibilité et permet d'accéder à un accompagnement où que vous soyez dans le monde. Nous nous retrouvons généralement chaque semaine ou toutes les deux semaines, selon vos besoins et votre rythme.",
+          "Les séances durent entre 45 et 60 minutes et se déroulent en visioconférence sécurisée. Vous avez simplement besoin d'un endroit calme et privé ainsi que d'une connexion internet stable. La thérapie en ligne offre plus de flexibilité et permet d'accéder à un accompagnement où que vous soyez dans le monde. Nous nous retrouvons généralement chaque semaine ou toutes les deux semaines, selon vos besoins et votre rythme. Si vous préférez un accompagnement en présentiel, je reçois également au cabinet, à la Maison Thérapeia à Eysines (Bordeaux Métropole), le mardi.",
       },
       {
         question: "Combien de temps dure un accompagnement ?",
@@ -248,7 +248,7 @@ const fr: Dictionary = {
       {
         question: "Où êtes-vous basée et quels fuseaux horaires couvrez-vous ?",
         answer:
-          "Je suis basée en France et je propose des horaires adaptés aux fuseaux européens ainsi qu'aux horaires américains qui se chevauchent. Ayant moi-même vécu à l'étranger, je me spécialise dans l'accompagnement des expatriés et des professionnels internationaux. L'expatriation peut faire émerger des défis spécifiques : isolement, questionnements identitaires, pression de « réussir son expatriation » ou difficulté à trouver sa place. La thérapie peut vous aider à traverser ces expériences avec plus de soutien et de clarté.",
+          "Je suis basée près de Bordeaux et je reçois en cabinet à Eysines le mardi. Pour les séances en visio, je propose des horaires adaptés aux fuseaux européens ainsi qu'aux horaires américains qui se chevauchent. Ayant moi-même vécu à l'étranger, je me spécialise dans l'accompagnement des expatriés et des professionnels internationaux. L'expatriation peut faire émerger des défis spécifiques : isolement, questionnements identitaires, pression de « réussir son expatriation » ou difficulté à trouver sa place. La thérapie peut vous aider à traverser ces expériences avec plus de soutien et de clarté.",
       },
       {
         question: "Quels sont vos tarifs ?",
@@ -319,10 +319,39 @@ const fr: Dictionary = {
     pageSubtitle:
       "Envoyez-moi un message, réservez un appel découverte gratuit de 15 minutes, ou réservez directement une séance — à vous de choisir ce qui vous convient.",
     formHeading: "Envoyer un message",
-    calendlyDiscoveryHeading: "Réserver un appel découverte",
-    calendlyDiscoveryDescription: "Appel découverte gratuit de 15 minutes — sans engagement.",
-    calendlySessionHeading: "Réserver une séance",
-    calendlySessionDescription: "Séance de thérapie individuelle, 1 heure.",
+    booking: {
+      heading: "Réserver un rendez-vous",
+      options: {
+        discovery: {
+          title: "Appel découverte",
+          detail: "15 min · Gratuit",
+          availability: "En visio",
+        },
+        online: {
+          title: "Séance en visio",
+          detail: `1 heure · ${FEES.singleSession}€`,
+          availability: "Lundi · Jeudi · Vendredi",
+        },
+        inPerson: {
+          title: "Séance en présentiel",
+          detail: `1 heure · ${FEES.singleSession}€`,
+          availability: "Mardi · Maison Thérapeia, Eysines",
+        },
+      },
+    },
+    practiceInfo: {
+      heading: "Infos pratiques",
+      intro:
+        "Je propose des séances en présentiel et en téléconsultation, en français ou en anglais selon votre préférence.",
+      bullets: [
+        "Mardi : consultations en cabinet à la Maison Thérapeia, Eysines (Bordeaux Métropole)",
+        "Lundi, jeudi et vendredi : consultations en téléconsultation, où que vous soyez",
+      ],
+      entranceNote: "L'entrée se fait par l'impasse du Commerce.",
+      mapsCta: "Ouvrir dans Google Maps",
+      photoAltExterior: "La Maison Thérapeia — le cabinet à Eysines",
+      photoAltInterior: "Le bureau de consultation à la Maison Thérapeia",
+    },
     calendlyFallback: "Lien de réservation non configuré.",
     fields: {
       name: "Votre prénom et nom",
@@ -354,6 +383,11 @@ const fr: Dictionary = {
   forms: {
     submitting: "Envoi en cours…",
     tryAgain: "Réessayer",
+  },
+
+  footer: {
+    schedule:
+      "Cabinet : Maison Thérapeia, Eysines (mardi) · Téléconsultation : lundi, jeudi, vendredi",
   },
 }
 
