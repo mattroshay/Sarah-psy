@@ -329,7 +329,7 @@ const en: Dictionary = {
         online: {
           title: "Online session",
           detail: `1 hour · ${FEES.singleSession}€`,
-          availability: "Monday · Thursday · Friday",
+          availability: "Monday · Tuesday · Thursday · Friday",
         },
         inPerson: {
           title: "In-person session",
@@ -344,7 +344,7 @@ const en: Dictionary = {
         "I offer both in-person and online sessions, in French or English, depending on your preference.",
       bullets: [
         "Tuesdays: in-person sessions at Maison Thérapeia, Eysines (Bordeaux Metropolitan Area)",
-        "Mondays, Thursdays and Fridays: online sessions, available from anywhere",
+        "Mondays, Tuesdays, Thursdays and Fridays: online sessions",
       ],
       entranceNote: "Entrance via the impasse du Commerce.",
       mapsCta: "Open in Google Maps",
@@ -385,7 +385,7 @@ const en: Dictionary = {
 
   footer: {
     schedule:
-      "In-person: Maison Thérapeia, Eysines (Tuesdays) · Online: Monday, Thursday, Friday",
+      "In-person: Maison Thérapeia, Eysines (Tuesdays) · Online: Monday, Tuesday, Thursday, Friday",
   },
 }
 

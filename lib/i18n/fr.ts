@@ -330,7 +330,7 @@ const fr: Dictionary = {
         online: {
           title: "Séance en visio",
           detail: `1 heure · ${FEES.singleSession}€`,
-          availability: "Lundi · Jeudi · Vendredi",
+          availability: "Lundi · Mardi · Jeudi · Vendredi",
         },
         inPerson: {
           title: "Séance en présentiel",
@@ -345,7 +345,7 @@ const fr: Dictionary = {
         "Je propose des séances en présentiel et en téléconsultation, en français ou en anglais selon votre préférence.",
       bullets: [
         "Mardi : consultations en cabinet à la Maison Thérapeia, Eysines (Bordeaux Métropole)",
-        "Lundi, jeudi et vendredi : consultations en téléconsultation, où que vous soyez",
+        "Lundi, mardi, jeudi et vendredi : consultations en téléconsultation",
       ],
       entranceNote: "L'entrée se fait par l'impasse du Commerce.",
       mapsCta: "Ouvrir dans Google Maps",
@@ -387,7 +387,7 @@ const fr: Dictionary = {
 
   footer: {
     schedule:
-      "Cabinet : Maison Thérapeia, Eysines (mardi) · Téléconsultation : lundi, jeudi, vendredi",
+      "Cabinet : Maison Thérapeia, Eysines (mardi) · Téléconsultation : lundi, mardi, jeudi, vendredi",
   },
 }
 
