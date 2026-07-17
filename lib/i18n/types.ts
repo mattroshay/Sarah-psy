@@ -179,6 +179,29 @@ export interface FormsDict {
 export interface FooterDict {
   scheduleInPerson: string
   scheduleOnline: string
+  legalNotice: string
+  privacyPolicy: string
+  manageCookies: string
+}
+
+export interface CookieConsentDict {
+  ariaLabel: string
+  message: string
+  learnMore: string
+  accept: string
+  refuse: string
+}
+
+export interface LegalSection {
+  heading: string
+  paragraphs: string[]
+  bullets?: string[]
+}
+
+export interface LegalPageDict {
+  pageTitle: string
+  pageSubtitle: string
+  sections: LegalSection[]
 }
 
 export interface Dictionary {
@@ -193,4 +216,7 @@ export interface Dictionary {
   cta: CtaDict
   forms: FormsDict
   footer: FooterDict
+  cookieConsent: CookieConsentDict
+  legalNotice: LegalPageDict
+  privacyPolicy: LegalPageDict
 }

@@ -3,6 +3,7 @@ import type { FooterDict, NavDict } from '@/lib/i18n/types'
 import type { Locale } from '@/lib/routes'
 import { getPublicSlug } from '@/lib/routes'
 import { CopyrightYear } from './CopyrightYear'
+import { ManageCookiesButton } from './CookieConsent'
 
 interface FooterProps {
   locale: Locale
@@ -94,6 +95,20 @@ export function Footer({ locale, nav, footer, contactEmail, contactPhone }: Foot
         <span>© <CopyrightYear /> Sarah Cousin Roshay. All rights reserved.</span>
         <span aria-hidden="true" className="hidden sm:inline">·</span>
         <span>SIRET: 97745187100023</span>
+        <span aria-hidden="true" className="hidden sm:inline">·</span>
+        <a
+          href={`/${locale}/${getPublicSlug(locale, 'legal-notice')}`}
+          className="hover:text-white/70 underline transition-colors"
+        >
+          {footer.legalNotice}
+        </a>
+        <a
+          href={`/${locale}/${getPublicSlug(locale, 'privacy-policy')}`}
+          className="hover:text-white/70 underline transition-colors"
+        >
+          {footer.privacyPolicy}
+        </a>
+        <ManageCookiesButton label={footer.manageCookies} />
       </div>
     </footer>
   )
