@@ -4,7 +4,10 @@ import { getAllPosts } from '@/lib/blog'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'
 
-const STATIC_PAGES = ['', 'about', 'how-i-help', 'my-specialties', 'faq', 'blog', 'contact']
+const STATIC_PAGES = ['', 'about', 'how-i-help', 'my-specialties', 'faq', 'blog', 'contact', 'legal-notice', 'privacy-policy']
+
+/** Legal pages are linked for completeness but shouldn't compete with content pages. */
+const LOW_PRIORITY_PAGES = ['legal-notice', 'privacy-policy']
 
 function urlFor(locale: Locale, page: string): string {
   const slug = page ? getPublicSlug(locale, page) : ''
@@ -23,7 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     )
     languages['x-default'] = urlFor('en', page)
     // Home page ranks highest; the other top-level pages share a lower tier.
-    const priority = page === '' ? 1 : 0.8
+    const priority = page === '' ? 1 : LOW_PRIORITY_PAGES.includes(page) ? 0.3 : 0.8
     for (const locale of LOCALES) {
       entries.push({
         url: urlFor(locale, page),

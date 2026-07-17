@@ -17,6 +17,8 @@ const FR_SLUG_OVERRIDES: Record<string, string> = {
   about: 'a-propos',
   'how-i-help': 'comment-je-vous-aide',
   'my-specialties': 'mes-specialites',
+  'legal-notice': 'mentions-legales',
+  'privacy-policy': 'politique-de-confidentialite',
 }
 
 /** Reverse map: FR public slug → internal (EN) segment */

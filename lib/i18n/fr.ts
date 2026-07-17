@@ -386,6 +386,107 @@ const fr: Dictionary = {
   footer: {
     scheduleInPerson: "Cabinet : Maison Thérapeia, Eysines (mardi)",
     scheduleOnline: "Téléconsultation : lundi, mardi, jeudi, vendredi",
+    legalNotice: "Mentions légales",
+    privacyPolicy: "Politique de confidentialité",
+    manageCookies: "Gérer les cookies",
+  },
+
+  cookieConsent: {
+    ariaLabel: "Consentement aux cookies",
+    message:
+      "Ce site utilise des cookies pour mesurer son audience (Google Analytics) et pour la fenêtre de prise de rendez-vous (Calendly). Vous pouvez les accepter ou les refuser — le site fonctionne pleinement dans les deux cas.",
+    learnMore: "En savoir plus",
+    accept: "Accepter",
+    refuse: "Refuser",
+  },
+
+  legalNotice: {
+    pageTitle: "Mentions légales",
+    pageSubtitle: "Informations requises par la loi pour la confiance dans l'économie numérique (LCEN)",
+    sections: [
+      {
+        heading: "Éditeur du site",
+        paragraphs: [
+          "Ce site est édité par Sarah Cousin Roshay, entrepreneur individuel (micro-entrepreneur), immatriculée sous le numéro SIRET 977 451 871 00023.",
+          "Adresse professionnelle : Maison Thérapeia, 76 avenue de la Libération, 33320 Eysines, France.",
+          "Directrice de la publication : Sarah Cousin Roshay. Vous pouvez la contacter via la page contact de ce site.",
+        ],
+      },
+      {
+        heading: "Hébergement",
+        paragraphs: [
+          "Ce site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — vercel.com.",
+        ],
+      },
+      {
+        heading: "Propriété intellectuelle",
+        paragraphs: [
+          "L'ensemble des contenus de ce site (textes, images, logo) est la propriété de Sarah Cousin Roshay, sauf mention contraire, et ne peut être reproduit sans autorisation écrite préalable.",
+        ],
+      },
+    ],
+  },
+
+  privacyPolicy: {
+    pageTitle: "Politique de confidentialité",
+    pageSubtitle: "Comment vos données personnelles sont traitées sur ce site",
+    sections: [
+      {
+        heading: "Responsable du traitement",
+        paragraphs: [
+          "Le responsable du traitement est Sarah Cousin Roshay, entrepreneur individuel (micro-entrepreneur), Maison Thérapeia, 76 avenue de la Libération, 33320 Eysines, France, joignable via la page contact de ce site.",
+        ],
+      },
+      {
+        heading: "Données collectées et finalités",
+        paragraphs: ["Selon votre utilisation du site, les données suivantes peuvent être traitées :"],
+        bullets: [
+          "Formulaire de contact — nom, adresse e-mail et votre message, utilisés uniquement pour vous répondre (traités par Formspree Inc., notre prestataire de formulaire).",
+          "Prise de rendez-vous — les informations saisies dans Calendly (nom, e-mail, créneau choisi), utilisées pour planifier votre séance (traitées par Calendly LLC).",
+          "Mesure d'audience — avec votre consentement uniquement, Google Analytics collecte des statistiques de navigation anonymisées (pages vues, localisation approximative, type d'appareil).",
+          "Hébergement et statistiques sans cookies — Vercel Inc. héberge le site et fournit des statistiques de visite agrégées, sans cookies.",
+        ],
+      },
+      {
+        heading: "Bases légales et transferts internationaux",
+        paragraphs: [
+          "La réponse à vos demandes et la planification des séances reposent sur des mesures précontractuelles prises à votre demande ; la mesure d'audience repose sur votre consentement, que vous pouvez retirer à tout moment.",
+          "Formspree, Calendly, Google et Vercel sont établis aux États-Unis. Les transferts sont encadrés par le Data Privacy Framework UE–États-Unis et/ou les clauses contractuelles types de la Commission européenne.",
+        ],
+      },
+      {
+        heading: "Durées de conservation",
+        paragraphs: [],
+        bullets: [
+          "Messages du formulaire de contact : au maximum 12 mois après notre dernier échange, sauf si un suivi thérapeutique commence.",
+          "Données Google Analytics : 14 mois.",
+          "Votre choix en matière de cookies : 6 mois, après quoi le bandeau vous interroge à nouveau.",
+        ],
+      },
+      {
+        heading: "Cookies",
+        paragraphs: ["Ce site utilise les cookies suivants :"],
+        bullets: [
+          "cookie-consent — enregistre votre choix accepter/refuser (6 mois). Strictement fonctionnel.",
+          "NEXT_LOCALE — mémorise votre préférence de langue. Strictement fonctionnel.",
+          "_ga et _ga_* (Google Analytics) — mesure d'audience, déposés uniquement si vous acceptez (13 mois).",
+          "Cookies Calendly — déposés uniquement à l'ouverture de la fenêtre de réservation, qui nécessite votre consentement ; sans celui-ci, les liens de réservation ouvrent simplement calendly.com dans un nouvel onglet.",
+        ],
+      },
+      {
+        heading: "Vos droits",
+        paragraphs: [
+          "Vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données, ainsi que d'un droit d'opposition et de limitation du traitement. Pour les exercer, utilisez la page contact de ce site. Vous pouvez modifier votre choix en matière de cookies à tout moment via le lien « Gérer les cookies » en pied de page.",
+          "Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (cnil.fr), l'autorité française de protection des données.",
+        ],
+      },
+      {
+        heading: "Note sur les informations sensibles",
+        paragraphs: [
+          "Ce site ne collecte aucune donnée de santé. Merci d'éviter d'inclure des informations personnelles sensibles dans le formulaire de contact — ces sujets ont leur place en séance, dans un cadre strictement confidentiel.",
+        ],
+      },
+    ],
   },
 }
 

@@ -384,6 +384,107 @@ const en: Dictionary = {
   footer: {
     scheduleInPerson: "In-person: Maison Thérapeia, Eysines (Tuesdays)",
     scheduleOnline: "Online: Monday, Tuesday, Thursday, Friday",
+    legalNotice: "Legal notice",
+    privacyPolicy: "Privacy policy",
+    manageCookies: "Manage cookies",
+  },
+
+  cookieConsent: {
+    ariaLabel: "Cookie consent",
+    message:
+      "This site uses cookies to measure its audience (Google Analytics) and to power the appointment-booking window (Calendly). You can accept or refuse them — the site works fully either way.",
+    learnMore: "Learn more",
+    accept: "Accept",
+    refuse: "Refuse",
+  },
+
+  legalNotice: {
+    pageTitle: "Legal notice",
+    pageSubtitle: "Information required by French law (LCEN)",
+    sections: [
+      {
+        heading: "Site publisher",
+        paragraphs: [
+          "This website is published by Sarah Cousin Roshay, sole trader (micro-entrepreneur), registered under SIRET number 977 451 871 00023.",
+          "Professional address: Maison Thérapeia, 76 avenue de la Libération, 33320 Eysines, France.",
+          "Publication director: Sarah Cousin Roshay. You can get in touch through the contact page of this site.",
+        ],
+      },
+      {
+        heading: "Hosting",
+        paragraphs: [
+          "This site is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States — vercel.com.",
+        ],
+      },
+      {
+        heading: "Intellectual property",
+        paragraphs: [
+          "All content on this site (texts, images, logo) is the property of Sarah Cousin Roshay unless stated otherwise, and may not be reproduced without prior written permission.",
+        ],
+      },
+    ],
+  },
+
+  privacyPolicy: {
+    pageTitle: "Privacy policy",
+    pageSubtitle: "How your personal data is handled on this site",
+    sections: [
+      {
+        heading: "Data controller",
+        paragraphs: [
+          "The data controller is Sarah Cousin Roshay, sole trader (micro-entrepreneur), Maison Thérapeia, 76 avenue de la Libération, 33320 Eysines, France, reachable through the contact page of this site.",
+        ],
+      },
+      {
+        heading: "What data is collected, and why",
+        paragraphs: ["Depending on how you use the site, the following data may be processed:"],
+        bullets: [
+          "Contact form — name, email address and your message, used solely to reply to you (processed by Formspree Inc., our form provider).",
+          "Appointment booking — the details you enter in Calendly (name, email, chosen time slot), used to schedule your session (processed by Calendly LLC).",
+          "Audience measurement — with your consent only, Google Analytics collects anonymised browsing statistics (pages viewed, approximate location, device type).",
+          "Hosting and cookieless analytics — Vercel Inc. hosts the site and provides aggregate, cookie-free visit statistics.",
+        ],
+      },
+      {
+        heading: "Legal bases and international transfers",
+        paragraphs: [
+          "Replying to your enquiries and scheduling sessions relies on pre-contractual measures taken at your request; audience measurement relies on your consent, which you can withdraw at any time.",
+          "Formspree, Calendly, Google and Vercel are based in the United States. Transfers are governed by the EU–US Data Privacy Framework and/or the European Commission's standard contractual clauses.",
+        ],
+      },
+      {
+        heading: "How long data is kept",
+        paragraphs: [],
+        bullets: [
+          "Contact-form messages: no longer than 12 months after our last exchange, unless a therapeutic relationship begins.",
+          "Google Analytics data: 14 months.",
+          "Your cookie choice: 6 months, after which the banner asks again.",
+        ],
+      },
+      {
+        heading: "Cookies",
+        paragraphs: ["This site uses the following cookies:"],
+        bullets: [
+          "cookie-consent — stores your accept/refuse choice (6 months). Strictly functional.",
+          "NEXT_LOCALE — remembers your language preference. Strictly functional.",
+          "_ga and _ga_* (Google Analytics) — audience measurement, set only if you accept (13 months).",
+          "Calendly cookies — set only when the booking window opens, which requires your consent; without it, booking links simply open calendly.com in a new tab.",
+        ],
+      },
+      {
+        heading: "Your rights",
+        paragraphs: [
+          "You have the right to access, rectify, erase and port your data, and to object to or restrict its processing. To exercise these rights, use the contact page of this site. You can change your cookie choice at any time via the “Manage cookies” link in the footer.",
+          "If you believe your rights have not been respected, you may lodge a complaint with the CNIL (cnil.fr), the French data-protection authority.",
+        ],
+      },
+      {
+        heading: "A note on sensitive information",
+        paragraphs: [
+          "This website does not collect any health data. Please avoid including sensitive personal details in the contact form — such matters are best discussed directly during a session, which is bound by strict confidentiality.",
+        ],
+      },
+    ],
   },
 }
 

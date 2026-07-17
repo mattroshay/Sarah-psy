@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import Script from 'next/script'
-import { LOCALES, type Locale, getAlternatePath } from '@/lib/routes'
+import { LOCALES, type Locale, getAlternatePath, getPublicSlug } from '@/lib/routes'
 import { getDictionary } from '@/lib/i18n'
 import { jsonLdString } from '@/lib/jsonLd'
 import { Navigation } from '@/components/ui/Navigation'
 import { Footer } from '@/components/ui/Footer'
+import { CookieBanner, ConsentScripts } from '@/components/ui/CookieConsent'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'
 const HEADSHOT_URL = `${SITE_URL}/images/sarah-headshot.jpg`
@@ -150,14 +150,11 @@ export default async function LocaleLayout({ children, params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }}
       />
-      <link
-        rel="stylesheet"
-        href="https://assets.calendly.com/assets/external/widget.css"
-        precedence="default"
-      />
-      <Script
-        src="https://assets.calendly.com/assets/external/widget.js"
-        strategy="lazyOnload"
+      {/* GA + Calendly widget load only after the visitor accepts cookies */}
+      <ConsentScripts gaId={process.env.NEXT_PUBLIC_GA4_ID} />
+      <CookieBanner
+        dict={dict.cookieConsent}
+        privacyHref={`/${locale}/${getPublicSlug(locale as Locale, 'privacy-policy')}`}
       />
       <Navigation
         locale={locale as Locale}
