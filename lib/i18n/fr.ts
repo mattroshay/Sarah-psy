@@ -14,8 +14,10 @@ const fr: Dictionary = {
   },
 
   home: {
+    heroHeading: "Thérapeute TCC à Bordeaux et en téléconsultation",
     heroTagline:
       "Se sentir mieux. Penser plus clairement. Construire une vie plus équilibrée.",
+    heroImageAlt: "Sarah Cousin Roshay, thérapeute TCC à Bordeaux",
     heroSubhead:
       "Thérapie TCC en ligne, en français et en anglais, pour adultes et adolescents. Accompagnement spécialisé en anxiété, stress, transitions de vie, exigences de la parentalité, pression professionnelle et burn-out.",
     heroPrimary: "Réserver un appel découverte gratuit",
@@ -26,7 +28,7 @@ const fr: Dictionary = {
       "Vous n'avez pas à traverser cela seul·e. La thérapie peut vous aider à mieux comprendre ce que vous vivez et à développer des outils concrets pour retrouver un équilibre et un mieux-être.",
     aboutStripHeading: "Une thérapie qui vous parle",
     aboutStripBody:
-      "Je suis thérapeute bilingue en thérapie cognitivo-comportementale (TCC). J'ai vécu l'expatriation, connu la pression du monde de l'entreprise et je suis mère. Mon approche est collaborative, pratique et orientée vers les solutions. Je vous accueille avec bienveillance, sans jugement, pour que vous puissiez explorer vos difficultés et avancer à votre rythme. Mon parcours diversifié, mon expérience en entreprise et mes certifications en psychothérapie me permettent de vous proposer un accompagnement adapté à vos besoins et à vos objectifs.",
+      "Je suis thérapeute en thérapie cognitivo-comportementale (TCC), en français et en anglais. J'ai vécu l'expatriation, connu la pression du monde de l'entreprise et je suis mère. Mon approche est collaborative, pratique et orientée vers les solutions. Je vous accueille avec bienveillance, sans jugement, pour que vous puissiez explorer vos difficultés et avancer à votre rythme. Mon parcours diversifié, mon expérience en entreprise et mes certifications en psychothérapie me permettent de vous proposer un accompagnement adapté à vos besoins et à vos objectifs.",
     credentialBadges: [
       "Certifiée en TCC",
       "Expérience vécue de l'expatriation",
@@ -96,7 +98,7 @@ const fr: Dictionary = {
   about: {
     pageTitle: "À propos de moi",
     pageSubtitle:
-      "Thérapeute TCC bilingue avec une expérience vécue de l'expatriation, du stress professionnel et de la parentalité.",
+      "Thérapeute TCC à Bordeaux, avec une expérience vécue de l'expatriation, du stress professionnel et de la parentalité.",
     storyHeading: "De l'entreprise à la psychologie",
     storyParagraphs: [
       "Pendant quinze ans, j'ai évolué dans des environnements exigeants, où la performance, la résilience et la capacité à gérer la pression étaient essentielles. Je sais ce que c'est que de réussir en apparence tout en luttant intérieurement. En travaillant dans la communication interne et l'engagement des collaborateurs, j'ai accompagné des personnes confrontées aux changements organisationnels, à la pression professionnelle et aux défis croissants liés au stress, au burn-out et à l'équilibre entre vie professionnelle et vie personnelle.",
@@ -396,6 +398,7 @@ const fr: Dictionary = {
   },
 
   footer: {
+    tagline: "Thérapie TCC à Bordeaux et en téléconsultation, en français et en anglais.",
     scheduleInPerson: "Cabinet : Maison Thérapeia, Eysines (mardi)",
     scheduleOnline: "Téléconsultation : lundi, mardi, jeudi, vendredi",
     legalNotice: "Mentions légales",

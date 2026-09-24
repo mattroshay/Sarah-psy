@@ -10,7 +10,11 @@ export interface NavDict {
 }
 
 export interface HomeDict {
+  /** The h1 — carries the search keyword. */
+  heroHeading: string
+  /** Sarah's tagline, rendered as the lede under the h1. */
   heroTagline: string
+  heroImageAlt: string
   heroSubhead: string
   heroPrimary: string
   heroSecondary: string
@@ -185,6 +189,7 @@ export interface FormsDict {
 }
 
 export interface FooterDict {
+  tagline: string
   scheduleInPerson: string
   scheduleOnline: string
   legalNotice: string

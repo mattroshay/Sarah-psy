@@ -40,7 +40,7 @@ export function Footer({ locale, nav, footer, contactEmail, contactPhone }: Foot
             />
           </a>
           <p className="text-sm text-white/60 leading-relaxed max-w-xs">
-            Bilingual CBT therapist online — English & French.
+            {footer.tagline}
           </p>
           <p className="text-sm text-white/60 leading-relaxed max-w-sm">
             {footer.scheduleInPerson}

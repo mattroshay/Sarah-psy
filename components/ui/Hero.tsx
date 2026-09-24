@@ -4,6 +4,10 @@ import { CalendlyButton } from './CalendlyButton'
 import { cn } from '@/lib/cn'
 
 interface HeroProps {
+  /** The h1. Carries the search keyword ("CBT therapist in Bordeaux"), because
+   * the tagline below it deliberately doesn't. */
+  heading: string
+  /** Sarah's tagline. Kept prominent as a lede, just no longer the h1. */
   tagline: string
   subhead: string
   primaryLabel: string
@@ -16,6 +20,7 @@ interface HeroProps {
 }
 
 export function Hero({
+  heading,
   tagline,
   subhead,
   primaryLabel,
@@ -33,12 +38,17 @@ export function Hero({
         className
       )}
     >
-      <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-5">
         <h1 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">
-          {tagline}
+          {heading}
         </h1>
-        <p className="text-lg text-muted leading-relaxed max-w-lg">{subhead}</p>
-        <div className="flex flex-wrap gap-4">
+        <p className="font-heading text-xl md:text-2xl font-medium text-sage-dark leading-snug max-w-lg">
+          {tagline}
+        </p>
+        <p className="text-base md:text-lg text-muted leading-relaxed max-w-lg">
+          {subhead}
+        </p>
+        <div className="flex flex-wrap gap-4 mt-1">
           <CalendlyButton href={primaryHref} variant="primary" size="lg">
             {primaryLabel}
           </CalendlyButton>

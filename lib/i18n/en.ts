@@ -14,7 +14,9 @@ const en: Dictionary = {
   },
 
   home: {
+    heroHeading: "English-Speaking CBT Therapist in Bordeaux & Online",
     heroTagline: "Feel better. Think clearer. Build a more balanced life.",
+    heroImageAlt: "Sarah Cousin Roshay, CBT therapist in Bordeaux",
     heroSubhead:
       "Online CBT therapy in English & French — for adults and teens navigating anxiety, stress, and life transitions. My specialties: expats, parents and professionals dealing with work stress & burnout.",
     heroPrimary: "Book a free discovery call",
@@ -25,7 +27,7 @@ const en: Dictionary = {
       "You don't need to go through it by yourself. Therapy can help you better understand what you are going through and develop practical tools to regain balance and wellbeing.",
     aboutStripHeading: "A therapy that speaks to you",
     aboutStripBody:
-      "I'm a bilingual Cognitive Behavioural Therapy (CBT) therapist who has lived the expat life, navigated corporate pressure, and is a mother. My approach is collaborative, practical, and solution-focused, providing a safe, supportive, and non-judgmental space where you can explore your challenges and move forward at your own pace. My diverse background, my corporate experience and my certifications in psychotherapy allow me to provide you a tailored approach according to your needs and objectives.",
+      "I'm a Cognitive Behavioural Therapy (CBT) therapist working in English and French, who has lived the expat life, navigated corporate pressure, and is a mother. My approach is collaborative, practical, and solution-focused, providing a safe, supportive, and non-judgmental space where you can explore your challenges and move forward at your own pace. My diverse background, my corporate experience and my certifications in psychotherapy allow me to provide you a tailored approach according to your needs and objectives.",
     credentialBadges: [
       "CBT Certified",
       "Lived Expat Experience",
@@ -95,7 +97,7 @@ const en: Dictionary = {
   about: {
     pageTitle: "About me",
     pageSubtitle:
-      "Bilingual CBT therapist with lived experience of expat life, corporate stress, and parenthood.",
+      "English-speaking CBT therapist with lived experience of expat life, corporate stress, and parenthood.",
     storyHeading: "From corporate to psychology",
     storyParagraphs: [
       "For fifteen years, I worked in corporate environments — in roles that demanded performance, resilience, and an ability to absorb pressure without showing it. I know what it means to succeed on the outside while quietly struggling on the inside. As I worked in internal communication and employee engagement, my job was to support individuals navigating organisational change, professional pressure, and increasing challenges related to stress, burnout, and work-life balance.",
@@ -394,6 +396,7 @@ const en: Dictionary = {
   },
 
   footer: {
+    tagline: "CBT therapy in English and French — online and in Bordeaux.",
     scheduleInPerson: "In-person: Maison Thérapeia, Eysines (Tuesdays)",
     scheduleOnline: "Online: Monday, Tuesday, Thursday, Friday",
     legalNotice: "Legal notice",

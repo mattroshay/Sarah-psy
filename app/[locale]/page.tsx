@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata(locale as Locale, null, {
     title: 'English-Speaking CBT Therapist | Bordeaux & Online | Sarah Cousin Roshay',
     description:
-      'Bilingual CBT therapy for expats and professionals — online in English & French, and in person near Bordeaux (Eysines). Book a free call today.',
+      'English-speaking CBT therapy for expats and professionals — online in English & French, and in person in Eysines, near Bordeaux. Book a free call today.',
     imageUrl: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sarah-psy.com'}/images/sarah-headshot.jpg`,
   }, {
     title: 'Thérapeute TCC | Bordeaux (Eysines) & en ligne | Sarah Cousin Roshay',
@@ -51,6 +51,7 @@ export default async function HomePage({ params }: Props) {
     <>
       {/* Hero */}
       <Hero
+        heading={home.heroHeading}
         tagline={home.heroTagline}
         subhead={home.heroSubhead}
         primaryLabel={home.heroPrimary}
@@ -58,7 +59,7 @@ export default async function HomePage({ params }: Props) {
         secondaryLabel={home.heroSecondary}
         secondaryHref={`/${locale}/${getPublicSlug(locale as Locale, 'about')}`}
         imageSrc="/images/sarah-headshot.jpg"
-        imageAlt="Sarah Cousin Roshay — bilingual CBT therapist"
+        imageAlt={home.heroImageAlt}
       />
 
       {/* Intro block — paired with banner. Mobile: text first, then image (avoids back-to-back images with hero headshot). Desktop: image-left, text-right. */}

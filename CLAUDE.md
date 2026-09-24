@@ -133,7 +133,9 @@ Per-page `generateMetadata` — the canonical title/description table is at `doc
 
 ## Tone & voice
 
-Warm, credible, specific. Lean on Sarah's lived-credibility angles: bilingual native, expat experience, 15 years in corporate, parenting cert, CBT-trained. Speak to intelligent, goal-oriented people in their own language ("burnout", "imposter syndrome", "culture shock", "matrescence").
+Warm, credible, specific. Lean on Sarah's lived-credibility angles: expat experience, 15 years in corporate, parenting cert, CBT-trained, and practising in both English and French. Speak to intelligent, goal-oriented people in their own language ("burnout", "imposter syndrome", "culture shock", "matrescence").
+
+**Don't use "bilingual" / "bilingue" as positioning.** It's a self-description; search queries are need-descriptions. Every blog `keyword:` targeting the language angle uses "english speaking therapist France" / "thérapeute anglophone France" — none uses "bilingual". In EN copy say **English-speaking**; in FR copy drop the language claim entirely (a French client searching *thérapeute TCC Bordeaux* doesn't care, and the `therapeute-anglophone-france` post already owns that angle). The *capability* — sessions in English or French — is fine as body copy; it's the label in titles, H1s and meta descriptions that was removed. The two testimonial quotes mentioning bilingualism are a patient's own words and stay untouched.
 
 - ❌ "Evidence-based cognitive behavioral interventions facilitate emotional regulation."
 - ✅ "Burnout is real, and you're not broken — therapy can help you find your way back."

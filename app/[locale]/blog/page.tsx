@@ -20,11 +20,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata(locale as Locale, 'blog', {
     title: 'Therapy Blog | Expat, Burnout & Parenting Support | Sarah Cousin Roshay',
     description:
-      'Practical reading on expat life, burnout, and modern parenthood — written by a bilingual CBT therapist who has lived each of these experiences.',
+      'Practical reading on expat life, burnout, and modern parenthood — written by an English-speaking CBT therapist who has lived each of these experiences.',
   }, {
     title: 'Blog — Thérapie pour expatriés, burnout & parentalité',
     description:
-      "Réflexions pratiques sur l'expatriation, le burn-out et la parentalité — par une thérapeute TCC bilingue qui a vécu ces expériences de l'intérieur.",
+      "Réflexions pratiques sur l'expatriation, le burn-out et la parentalité — par une thérapeute TCC qui a vécu ces expériences de l'intérieur.",
   })
 }
 
