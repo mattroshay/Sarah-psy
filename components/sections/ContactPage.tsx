@@ -1,7 +1,7 @@
 import type { ContactDict, FormsDict } from '@/lib/i18n/types'
 import { ContactForm } from '@/components/ui/ContactForm'
 import { BookingChooser } from '@/components/ui/BookingChooser'
-import { PracticeInfo } from '@/components/sections/PracticeInfo'
+import { PracticeInfo, ServiceArea } from '@/components/sections/PracticeInfo'
 
 interface ContactPageProps {
   contact: ContactDict
@@ -50,6 +50,7 @@ export function ContactPage({
       </div>
 
       <PracticeInfo practiceInfo={contact.practiceInfo} />
+      <ServiceArea practiceInfo={contact.practiceInfo} />
     </div>
   )
 }

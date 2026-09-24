@@ -75,19 +75,27 @@ const jsonLd = {
         latitude: 44.88504,
         longitude: -0.65133,
       },
+      // Keep in step with contact.practiceInfo.areaCommunes, which is the
+      // visible version of this list on /contact.
       areaServed: [
         { '@type': 'City', name: 'Eysines' },
         { '@type': 'City', name: 'Saint-Médard-en-Jalles' },
         { '@type': 'City', name: 'Le Haillan' },
         { '@type': 'City', name: 'Mérignac' },
         { '@type': 'City', name: 'Bruges' },
+        { '@type': 'City', name: 'Blanquefort' },
+        { '@type': 'City', name: 'Le Taillan-Médoc' },
+        { '@type': 'City', name: 'Saint-Aubin-de-Médoc' },
         { '@type': 'City', name: 'Bordeaux' },
+        // Caudéran is a Bordeaux quartier, not a commune — Place, not City.
+        { '@type': 'Place', name: 'Caudéran, Bordeaux' },
         { '@type': 'AdministrativeArea', name: 'Bordeaux Métropole' },
         'FR',
         'GB',
         'US',
         'BE',
         'CH',
+        'AE',
       ],
       knowsLanguage: ['en', 'fr'],
       serviceType: 'Cognitive Behavioral Therapy',

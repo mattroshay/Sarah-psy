@@ -152,8 +152,16 @@ export interface ContactDict {
     heading: string
     intro: string
     bullets: string[]
+    /** Postal address as displayed. Lives here, not in the component, so /fr
+     * isn't served an English-punctuated string. */
+    address: string
     entranceNote: string
     mapsCta: string
+    areaHeading: string
+    areaIntro: string
+    /** Communes actually served from the Eysines cabinet. Mirrored by
+     * `areaServed` in the ProfessionalService JSON-LD — keep the two in step. */
+    areaCommunes: string[]
     photoAltExterior: string
     photoAltInterior: string
   }
