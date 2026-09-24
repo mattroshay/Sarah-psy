@@ -18,13 +18,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!LOCALES.includes(locale as Locale)) return {}
 
   return buildMetadata(locale as Locale, 'faq', {
-    title: 'FAQ | Online CBT Therapy | Sarah Cousin Roshay',
+    title: 'Questions & Price | CBT Therapy in Bordeaux & Online | Sarah Cousin Roshay',
     description:
-      'Answers to common questions about CBT therapy online and in person near Bordeaux — sessions, languages, confidentiality, and how to book a free discovery call.',
+      'Session fees and packages, plus answers on how online and in-person CBT therapy near Bordeaux works — languages, confidentiality, and booking a free discovery call.',
   }, {
-    title: 'FAQ | Thérapie TCC en ligne | Sarah Cousin Roshay',
+    title: 'Questions & Tarifs | Thérapeute TCC à Bordeaux & en ligne | Sarah Cousin Roshay',
     description:
-      'Réponses aux questions fréquentes sur la TCC en ligne et en cabinet près de Bordeaux — séances, langues, confidentialité et réservation d’un appel découverte.',
+      'Tarifs des séances et forfaits, et réponses sur le déroulement de la TCC en ligne et en cabinet à Eysines (Bordeaux) — langues, confidentialité et appel découverte.',
   })
 }
 
@@ -65,8 +65,12 @@ text: item.answerBullets?.length
         <dl className="flex flex-col gap-4">
           {faq.items.map((item, i) => (
             <details
-              key={i}
-              className="border border-border rounded-xl overflow-hidden group"
+              key={item.id}
+              id={item.id}
+              /* The page is now named after the fee, so don't make people click
+                 to see it — the first question opens by default. */
+              open={i === 0}
+              className="scroll-mt-20 border border-border rounded-xl overflow-hidden group"
             >
               <summary className="flex items-center justify-between px-6 py-5 cursor-pointer list-none select-none bg-warm hover:bg-sage-light transition-colors">
                 <dt className="font-heading text-base font-bold text-charcoal pr-4">

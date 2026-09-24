@@ -7,7 +7,7 @@ const en: Dictionary = {
     about: "About",
     howIHelp: "How I Help",
     mySpecialties: "My Specialties",
-    faq: "FAQ",
+    faq: "Questions & Price",
     blog: "Blog",
     contact: "Contact",
     bookCall: "Book",
@@ -231,25 +231,11 @@ const en: Dictionary = {
   },
 
   faq: {
-    pageTitle: "Frequently Asked Questions",
-    pageSubtitle: "Everything you need to know before booking.",
+    pageTitle: "Questions & Price",
+    pageSubtitle: "Fees first, then everything else worth knowing before you book.",
     items: [
       {
-        question: "How do online sessions work?",
-        answer:
-          "Sessions are 45 to 60 minutes long and take place via secure video call. All you need is a quiet, private space and a stable internet connection. Online therapy offers flexibility and allows you to access support wherever you are in the world. We typically meet weekly or bi-weekly depending on your needs and availability. If you prefer to meet face to face, I also see clients in person at Maison Thérapeia in Eysines (Bordeaux) on Tuesdays.",
-      },
-      {
-        question: "How long does therapy take?",
-        answer:
-          "This depends on your needs and goals. Some come for a few sessions to work through a specific issue, while others choose longer-term support. We regularly review your progress together.",
-      },
-      {
-        question: "Where are you based and what time zones do you cover?",
-        answer:
-          "I'm based near Bordeaux, France, and see clients in person at my office in Eysines on Tuesdays. For online sessions, I work flexibly across European time zones and overlapping US hours. We'll find a slot that works for your schedule. I specialise in working with expats and international professionals from personal experience. Living abroad can bring unique challenges — such as isolation, identity shifts, or pressure to \"make it work\" — and therapy can help you navigate these more confidently.",
-      },
-      {
+        id: "pricing",
         question: "How much does a session cost?",
         answer: `An individual session is ${FEES.singleSession}€. I also offer packages designed to ease the financial side of therapy.`,
         answerBullets: [
@@ -258,11 +244,31 @@ const en: Dictionary = {
         ],
       },
       {
+        id: "affordability",
         question: "Is online therapy more affordable?",
         answer:
           "I offer transparent pricing that is often more accessible compared to private therapy in countries like the UK, Switzerland, or Dubai. This allows you to access consistent support without long waiting times or high costs. I also offer packages designed to ease the financial side of therapy, so cost is less of a barrier to getting support.",
       },
       {
+        id: "online-sessions",
+        question: "How do online sessions work?",
+        answer:
+          "Sessions are 45 to 60 minutes long and take place via secure video call. All you need is a quiet, private space and a stable internet connection. Online therapy offers flexibility and allows you to access support wherever you are in the world. We typically meet weekly or bi-weekly depending on your needs and availability. If you prefer to meet face to face, I also see clients in person at Maison Thérapeia in Eysines (Bordeaux) on Tuesdays.",
+      },
+      {
+        id: "duration",
+        question: "How long does therapy take?",
+        answer:
+          "This depends on your needs and goals. Some come for a few sessions to work through a specific issue, while others choose longer-term support. We regularly review your progress together.",
+      },
+      {
+        id: "location",
+        question: "Where are you based and what time zones do you cover?",
+        answer:
+          "I'm based near Bordeaux, France, and see clients in person at my office in Eysines on Tuesdays. For online sessions, I work flexibly across European time zones and overlapping US hours. We'll find a slot that works for your schedule. I specialise in working with expats and international professionals from personal experience. Living abroad can bring unique challenges — such as isolation, identity shifts, or pressure to \"make it work\" — and therapy can help you navigate these more confidently.",
+      },
+      {
+        id: "issues",
         question: "What kind of issues do you support?",
         answer: "I mainly support people with:",
         answerBullets: [
@@ -274,11 +280,13 @@ const en: Dictionary = {
         ],
       },
       {
+        id: "is-it-right",
         question: "How do I know if this is right for me?",
         answer:
           "If you're feeling overwhelmed, anxious, or stuck in patterns you can't seem to change, therapy can help. You don't need to be in crisis — many people come simply because they want to feel better and regain clarity. What is important is to feel comfortable with your therapist. The discovery call is a chance for you to ask questions, tell me a little about what you're going through, and get a feel for whether working together is the right fit. There's no pressure and no commitment required.",
       },
       {
+        id: "getting-started",
         question: "How do I get started?",
         answer:
           "You can book a discovery call where we explore what's going on for you, what you're looking for, and how we could work together. This is also a chance for you to see if you feel comfortable working with me.",

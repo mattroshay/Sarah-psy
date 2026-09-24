@@ -104,6 +104,9 @@ export interface FaqDict {
   pageTitle: string
   pageSubtitle: string
   items: Array<{
+    /** Stable anchor slug — order changes, links shouldn't. Used as the
+     * element id so individual questions can be linked (e.g. /faq#pricing). */
+    id: string
     question: string
     answer: string
     answerBullets?: string[]

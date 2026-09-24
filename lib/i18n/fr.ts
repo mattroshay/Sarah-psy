@@ -7,7 +7,7 @@ const fr: Dictionary = {
     about: "À propos",
     howIHelp: "Mon approche",
     mySpecialties: "Mes spécialités",
-    faq: "Questions",
+    faq: "Questions & Tarifs",
     blog: "Blog",
     contact: "Contact",
     bookCall: "Réserver",
@@ -232,25 +232,11 @@ const fr: Dictionary = {
   },
 
   faq: {
-    pageTitle: "Questions fréquentes",
-    pageSubtitle: "Tout ce que vous devez savoir avant de réserver.",
+    pageTitle: "Questions & Tarifs",
+    pageSubtitle: "Les tarifs d'abord, puis tout ce qu'il est utile de savoir avant de réserver.",
     items: [
       {
-        question: "Comment se déroulent les séances en ligne ?",
-        answer:
-          "Les séances durent entre 45 et 60 minutes et se déroulent en visioconférence sécurisée. Vous avez simplement besoin d'un endroit calme et privé ainsi que d'une connexion internet stable. La thérapie en ligne offre plus de flexibilité et permet d'accéder à un accompagnement où que vous soyez dans le monde. Nous nous retrouvons généralement chaque semaine ou toutes les deux semaines, selon vos besoins et votre rythme. Si vous préférez un accompagnement en présentiel, je reçois également au cabinet, à la Maison Thérapeia à Eysines (Bordeaux Métropole), le mardi.",
-      },
-      {
-        question: "Combien de temps dure un accompagnement ?",
-        answer:
-          "Cela dépend de vos besoins et de vos objectifs. Certaines personnes viennent pour quelques séances afin de travailler sur une difficulté précise, tandis que d'autres choisissent un accompagnement plus approfondi sur une plus longue durée. Nous faisons régulièrement le point ensemble sur votre évolution et vos besoins.",
-      },
-      {
-        question: "Où êtes-vous basée et quels fuseaux horaires couvrez-vous ?",
-        answer:
-          "Je suis basée près de Bordeaux et je reçois en cabinet à Eysines le mardi. Pour les séances en visio, je propose des horaires adaptés aux fuseaux européens ainsi qu'aux horaires américains qui se chevauchent. Ayant moi-même vécu à l'étranger, je me spécialise dans l'accompagnement des expatriés et des professionnels internationaux. L'expatriation peut faire émerger des défis spécifiques : isolement, questionnements identitaires, pression de « réussir son expatriation » ou difficulté à trouver sa place. La thérapie peut vous aider à traverser ces expériences avec plus de soutien et de clarté.",
-      },
-      {
+        id: "pricing",
         question: "Quels sont vos tarifs ?",
         answer: `Une séance individuelle coûte ${FEES.singleSession}€. Je propose également des forfaits afin de rendre l'accompagnement plus accessible financièrement :`,
         answerBullets: [
@@ -259,11 +245,31 @@ const fr: Dictionary = {
         ],
       },
       {
+        id: "affordability",
         question: "La thérapie en ligne est-elle plus abordable ?",
         answer:
           "Je propose une tarification transparente et accessible, souvent plus avantageuse que la thérapie privée dans des pays comme le Royaume-Uni, la Suisse ou Dubaï. La thérapie en ligne permet de bénéficier d'un accompagnement régulier et flexible, sans les contraintes de déplacement ni les longues listes d'attente. Des forfaits sont également proposés afin de rendre le suivi thérapeutique plus accessible dans la durée.",
       },
       {
+        id: "online-sessions",
+        question: "Comment se déroulent les séances en ligne ?",
+        answer:
+          "Les séances durent entre 45 et 60 minutes et se déroulent en visioconférence sécurisée. Vous avez simplement besoin d'un endroit calme et privé ainsi que d'une connexion internet stable. La thérapie en ligne offre plus de flexibilité et permet d'accéder à un accompagnement où que vous soyez dans le monde. Nous nous retrouvons généralement chaque semaine ou toutes les deux semaines, selon vos besoins et votre rythme. Si vous préférez un accompagnement en présentiel, je reçois également au cabinet, à la Maison Thérapeia à Eysines (Bordeaux Métropole), le mardi.",
+      },
+      {
+        id: "duration",
+        question: "Combien de temps dure un accompagnement ?",
+        answer:
+          "Cela dépend de vos besoins et de vos objectifs. Certaines personnes viennent pour quelques séances afin de travailler sur une difficulté précise, tandis que d'autres choisissent un accompagnement plus approfondi sur une plus longue durée. Nous faisons régulièrement le point ensemble sur votre évolution et vos besoins.",
+      },
+      {
+        id: "location",
+        question: "Où êtes-vous basée et quels fuseaux horaires couvrez-vous ?",
+        answer:
+          "Je suis basée près de Bordeaux et je reçois en cabinet à Eysines le mardi. Pour les séances en visio, je propose des horaires adaptés aux fuseaux européens ainsi qu'aux horaires américains qui se chevauchent. Ayant moi-même vécu à l'étranger, je me spécialise dans l'accompagnement des expatriés et des professionnels internationaux. L'expatriation peut faire émerger des défis spécifiques : isolement, questionnements identitaires, pression de « réussir son expatriation » ou difficulté à trouver sa place. La thérapie peut vous aider à traverser ces expériences avec plus de soutien et de clarté.",
+      },
+      {
+        id: "issues",
         question: "Quels types de difficultés accompagnez-vous ?",
         answer: "J'accompagne principalement des personnes confrontées à :",
         answerBullets: [
@@ -275,11 +281,13 @@ const fr: Dictionary = {
         ],
       },
       {
+        id: "is-it-right",
         question: "Comment savoir si la thérapie est faite pour moi ?",
         answer:
           "Vous n'avez pas besoin d'être en crise pour commencer une thérapie. Si vous vous sentez submergé·e, anxieux·se, épuisé·e ou bloqué·e dans certains schémas, la thérapie peut vous aider à retrouver plus de compréhension, de clarté et d'équilibre. Beaucoup de personnes commencent simplement parce qu'elles veulent se sentir mieux dans leur quotidien. L'essentiel est de vous sentir à l'aise avec votre thérapeute. L'appel découverte est justement un espace pour poser vos questions, partager brièvement ce que vous traversez et voir si travailler ensemble vous convient — sans pression ni engagement.",
       },
       {
+        id: "getting-started",
         question: "Comment commencer ?",
         answer:
           "Vous pouvez réserver un appel découverte gratuit de 15 minutes pour échanger sur ce que vous traversez, ce que vous recherchez et la manière dont nous pourrions travailler ensemble. C'est également l'occasion de voir si vous vous sentez à l'aise avec moi.",
