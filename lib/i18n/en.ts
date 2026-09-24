@@ -335,6 +335,10 @@ const en: Dictionary = {
           availability: ["Only Tuesdays", "Maison Thérapeia, Eysines"],
         },
       },
+      consentRequired:
+        "The booking calendar is provided by Calendly, which sets its own cookies. Accept cookies to load it here — or book directly on Calendly instead.",
+      consentCta: "Accept cookies to load the calendar",
+      consentDirectLink: "Book on Calendly instead",
     },
     practiceInfo: {
       heading: "Practical information",

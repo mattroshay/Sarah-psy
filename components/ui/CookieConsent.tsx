@@ -23,9 +23,16 @@ function subscribeToConsent(onChange: () => void) {
 const getServerConsent = () => undefined
 
 /** Tracks the stored consent value, staying in sync across components via the
- * consent-change window event. `undefined` = unknown (SSR/hydration). */
-function useConsent(): ConsentValue | null | undefined {
+ * consent-change window event. `undefined` = unknown (SSR/hydration).
+ * Exported so consent-gated embeds elsewhere (e.g. the Calendly iframe in
+ * BookingChooser) read the same store rather than duplicating the wiring. */
+export function useConsent(): ConsentValue | null | undefined {
   return useSyncExternalStore(subscribeToConsent, getStoredConsent, getServerConsent)
+}
+
+/** Re-opens the consent banner from anywhere. */
+export function openConsentBanner(): void {
+  window.dispatchEvent(new CustomEvent(CONSENT_OPEN_EVENT))
 }
 
 /**
@@ -122,7 +129,7 @@ export function ManageCookiesButton({ label }: { label: string }) {
   return (
     <button
       type="button"
-      onClick={() => window.dispatchEvent(new CustomEvent(CONSENT_OPEN_EVENT))}
+      onClick={openConsentBanner}
       className="text-white/40 hover:text-white/70 underline transition-colors"
     >
       {label}

@@ -135,6 +135,11 @@ export interface ContactDict {
       online: { title: string; detail: string; availability?: string[] }
       inPerson: { title: string; detail: string; availability?: string[] }
     }
+    /** Shown in place of the Calendly iframe when cookies have been refused —
+     * the embed sets its own third-party cookies, so it cannot load first. */
+    consentRequired: string
+    consentCta: string
+    consentDirectLink: string
   }
   practiceInfo: {
     heading: string
