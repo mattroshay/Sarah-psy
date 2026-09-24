@@ -472,7 +472,7 @@ const en: Dictionary = {
           "cookie-consent — stores your accept/refuse choice (6 months). Strictly functional.",
           "NEXT_LOCALE — remembers your language preference. Strictly functional.",
           "_ga and _ga_* (Google Analytics) — audience measurement, set only if you accept (13 months).",
-          "Calendly cookies — set only when the booking window opens, which requires your consent; without it, booking links simply open calendly.com in a new tab.",
+          "Calendly cookies — set only by the booking calendar on the contact page and the booking pop-up, both of which require your consent. Without it, no Calendly content loads and booking links simply open calendly.com in a new tab.",
         ],
       },
       {

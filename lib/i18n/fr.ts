@@ -474,7 +474,7 @@ const fr: Dictionary = {
           "cookie-consent — enregistre votre choix accepter/refuser (6 mois). Strictement fonctionnel.",
           "NEXT_LOCALE — mémorise votre préférence de langue. Strictement fonctionnel.",
           "_ga et _ga_* (Google Analytics) — mesure d'audience, déposés uniquement si vous acceptez (13 mois).",
-          "Cookies Calendly — déposés uniquement à l'ouverture de la fenêtre de réservation, qui nécessite votre consentement ; sans celui-ci, les liens de réservation ouvrent simplement calendly.com dans un nouvel onglet.",
+          "Cookies Calendly — déposés uniquement par le calendrier de réservation de la page contact et par la fenêtre de réservation, qui nécessitent tous deux votre consentement. Sans celui-ci, aucun contenu Calendly ne se charge et les liens de réservation ouvrent simplement calendly.com dans un nouvel onglet.",
         ],
       },
       {
