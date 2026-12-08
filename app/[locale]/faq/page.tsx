@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!LOCALES.includes(locale as Locale)) return {}
 
   return buildMetadata(locale as Locale, 'faq', {
-    title: 'Questions & Price | CBT Therapy in Bordeaux & Online | Sarah Cousin Roshay',
+    title: 'Questions & Fees | CBT Therapy in Bordeaux & Online | Sarah Cousin Roshay',
     description:
       'Session fees and packages, plus answers on how online and in-person CBT therapy near Bordeaux works — languages, confidentiality, and booking a free discovery call.',
   }, {

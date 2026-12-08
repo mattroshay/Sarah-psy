@@ -72,7 +72,11 @@ export default async function MySpecialtiesPage({ params }: Props) {
           {services.map(({ key, title, description, learnMore, href, image }) => (
             <article
               key={key}
-              className="bg-warm border border-border rounded-xl overflow-hidden flex flex-col transition-shadow hover:shadow-md"
+              // The nav's Specialties dropdown links here as /my-specialties#expats
+              // etc. `scroll-mt-20` clears the h-16 sticky header so the card
+              // heading doesn't land underneath it.
+              id={key}
+              className="scroll-mt-20 bg-warm border border-border rounded-xl overflow-hidden flex flex-col transition-shadow hover:shadow-md"
             >
               <div className="relative h-48 w-full">
                 <TintedImage

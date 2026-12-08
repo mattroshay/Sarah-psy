@@ -7,10 +7,19 @@ const en: Dictionary = {
     about: "About",
     howIHelp: "How I Help",
     mySpecialties: "My Specialties",
-    faq: "Questions & Price",
+    faq: "Questions & Fees",
     blog: "Blog",
     contact: "Contact",
     bookCall: "Book",
+    specialties: {
+      expats: "Expats",
+      burnout: "Burnout & Work Stress",
+      parenting: "Parenting Support",
+    },
+    mainNavigation: "Main navigation",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
+    toggleSpecialties: "Show specialties",
   },
 
   home: {
@@ -233,7 +242,7 @@ const en: Dictionary = {
   },
 
   faq: {
-    pageTitle: "Questions & Price",
+    pageTitle: "Questions & Fees",
     pageSubtitle: "Fees first, then everything else worth knowing before you book.",
     items: [
       {

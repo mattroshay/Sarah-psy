@@ -11,6 +11,15 @@ const fr: Dictionary = {
     blog: "Blog",
     contact: "Contact",
     bookCall: "Réserver",
+    specialties: {
+      expats: "Expatriés",
+      burnout: "Burn-out et stress professionnel",
+      parenting: "Soutien à la parentalité",
+    },
+    mainNavigation: "Navigation principale",
+    openMenu: "Ouvrir le menu",
+    closeMenu: "Fermer le menu",
+    toggleSpecialties: "Afficher les spécialités",
   },
 
   home: {

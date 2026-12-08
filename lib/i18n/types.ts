@@ -7,6 +7,22 @@ export interface NavDict {
   blog: string
   contact: string
   bookCall: string
+  /**
+   * Short labels for the My Specialties dropdown. Deliberately not reused from
+   * `mySpecialties.services.*.title` — those run to a full sentence ("Parenting
+   * support: parental anxiety, maternity, overwhelm…") and would wrap badly in a
+   * menu. Each one anchors to the matching card id on /my-specialties.
+   */
+  specialties: {
+    expats: string
+    burnout: string
+    parenting: string
+  }
+  /** Accessible names. Previously hardcoded English in Navigation.tsx. */
+  mainNavigation: string
+  openMenu: string
+  closeMenu: string
+  toggleSpecialties: string
 }
 
 export interface HomeDict {
