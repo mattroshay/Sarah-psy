@@ -74,7 +74,8 @@ lib/
 - Required frontmatter: `title`, `slug`, `locale`, `topic` (`expats | professionals | parents`), `publishedAt`, `excerpt`, `keyword`, `heroImage`, `heroImageAlt`, `relatedSlugs`.
 - Index page (`/blog`) renders three accordion sections (For Expats / Professionals / Parents). URL hashes (`#expats` etc.) auto-open the matching section.
 - Authoring workflow lives in [`BLOG-AUTHORING.md`](BLOG-AUTHORING.md). Image credits in [`CREDITS.md`](CREDITS.md).
-- Current posts: `english-speaking-therapist-france`, `expat-anxiety`, `burnout-or-tired`, `what-is-cbt`, `matrescence`, `why-your-child-triggers-you` (EN; FR equivalents have locale-specific slugs).
+- Current posts: `english-speaking-therapist-france`, `expat-anxiety`, `burnout-or-tired`, `what-is-cbt`, `matrescence`, `why-your-child-triggers-you`, `adhd-at-work`, `how-to-stop-overthinking`, `anxiety-vs-stress` (EN; FR equivalents have locale-specific slugs).
+- **Related posts are picked by `topic`, not `relatedSlugs`.** `app/[locale]/blog/[slug]/page.tsx` filters same-locale posts on matching `topic` and shows the first three; the `relatedSlugs` field is validated by the zod schema but never read. Keep filling it in (it documents intent and the index may use it later), but if you want two posts to cross-link, give them the same `topic`.
 
 ## Environment variables
 

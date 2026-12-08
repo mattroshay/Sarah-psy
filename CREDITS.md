@@ -7,11 +7,11 @@ The following photographs were provided by Sarah Cousin Roshay. All rights reser
 | File | Used by |
 |---|---|
 | public/images/issues-i-work-with.jpg | Home intro block, Burnout blog post |
-| public/images/specialties-3.jpg | About page accent |
+| public/images/specialties-3.jpg | About page accent, "How to stop overthinking" blog post (EN + FR) |
 | public/images/how-i-help-2.jpg | How I Help hero |
-| public/images/how-i-help-3.jpg | How I Help "Common issues" thumbnail |
+| public/images/how-i-help-3.jpg | How I Help "Common issues" thumbnail, "Anxiety vs. stress" blog post (EN + FR) |
 | public/images/specialties-expats.jpg | My Specialties — expats card |
-| public/images/online-therapy.jpg | My Specialties — burnout card |
+| public/images/online-therapy.jpg | My Specialties — burnout card, "ADHD at work" blog post (EN + FR) |
 | public/images/specialties-parenting.jpg | My Specialties — parenting card, "Perinatal anxiety" blog post |
 | public/images/specialties.jpg | How I Help — "Who I work with" thumbnail |
 | public/images/blog/what-is-cbt.jpg | "What is CBT" blog post |
